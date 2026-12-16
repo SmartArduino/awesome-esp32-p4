@@ -1,0 +1,257 @@
+{
+  "categories": [
+    {
+      "id": "os",
+      "en": "Operating systems, launchers and app platforms",
+      "zh": "操作系统、启动器与应用平台",
+      "blurb_en": "Firmware that turns a P4 board into a device you install apps on, instead of reflashing for every program.",
+      "blurb_zh": "把 P4 开发板变成可以装应用的设备,而不是每换一个程序就重新烧录。",
+      "repos": [
+        "SmartArduino/pxa-system",
+        "ByteWelder/Tactility",
+        "giltal/ESP32_P4_Launcher",
+        "jthwho/bmds",
+        "TheUnkn0wnC0DE/ESP32-OS",
+        "indecenti/NucleoOS-P4",
+        "kodediy/KodeOS",
+        "hey-its-brian/tab5-cyberdeck",
+        "zhaoker/M5stack_Tab5_AIO_box",
+        "Mozgi512/Clientre5",
+        "georgik/esp32-graphical-bootloader",
+        "espressif/esp-brookesia"
+      ]
+    },
+    {
+      "id": "linux",
+      "en": "Linux and classic operating systems",
+      "zh": "Linux 与经典操作系统",
+      "blurb_en": "Native ports and emulators that boot a full operating system on the chip.",
+      "blurb_zh": "在芯片上原生移植或用模拟器启动完整操作系统。",
+      "repos": [
+        "GrieferPig/esp32-s31-p4-linux",
+        "tsuyoshi-otake/m5stamp-p4-c6-linux",
+        "tsuyoshi-otake/m5stack-tab5-linux",
+        "mrbreaker/why2025-linux",
+        "Epiczhul/esp32p4-rv32ima",
+        "winitboonkliang/windows95-esp32p4",
+        "amcchord/M5Tab-Macintosh",
+        "rochus-keller/OberonSystem3Native"
+      ]
+    },
+    {
+      "id": "games",
+      "en": "Games, emulators and graphics engines",
+      "zh": "游戏、模拟器与图形引擎",
+      "repos": [
+        "espressif/esp32-quake",
+        "alexkid77/openlara_esp32p4",
+        "alexkid77/ESP32P4DOOM",
+        "fcipaq/snes9x_esp32",
+        "tobozo/M5Tab5-Game-and-Watch",
+        "AndyAiCardputer/nes-tab5-usb-host",
+        "SmartArduino/pxa-apps",
+        "georgik/esp-idf-component-raylib",
+        "NaitikSanas/MicroCanvas",
+        "0015/a3d"
+      ],
+      "notes": {
+        "espressif/esp32-quake": "Espressif's own port of a classic 3D shooter engine to the ESP32-P4 evaluation board.",
+        "alexkid77/openlara_esp32p4": "OpenLara engine port: 30 FPS software rendering on the ESP32-P4.",
+        "alexkid77/ESP32P4DOOM": "Classic first-person shooter engine port for the ESP32-P4."
+      }
+    },
+    {
+      "id": "home",
+      "en": "Home Assistant and smart-home panels",
+      "zh": "Home Assistant 与智能家居面板",
+      "repos": [
+        "MaxGramser/homeassistant_espscreen",
+        "GalusPeres/HomeTiles",
+        "cptkirki/BETTA-HA-PANEL",
+        "Axellum/M5-Tab5-ESPHome-LVGL",
+        "gbroeckling/esphome-devices",
+        "n-IA-hane/esphome-audio-stack",
+        "OpenSurface/SonosESP",
+        "alaltitov/Waveshare-ESP32-P4-86-Panel-ETH-2RO",
+        "iMike78/nest-mini-drop-in-pcb",
+        "catorendal-a11y/tessera-deck",
+        "joined/ESPTransit",
+        "trailcurrentoss/TrailCurrentFireside"
+      ]
+    },
+    {
+      "id": "video",
+      "en": "Video, cameras, KVM and USB displays",
+      "zh": "视频、摄像头、KVM 与 USB 显示",
+      "blurb_en": "Projects built on the P4's MIPI-CSI input, H.264 encoder and high-speed USB.",
+      "blurb_zh": "用到 P4 的 MIPI-CSI 输入、H.264 编码器和高速 USB 的项目。",
+      "repos": [
+        "espkvm/espkvm",
+        "jrowny/p4kvm",
+        "r4d10n/esp32p4-uvc-video",
+        "MapMindAI/ESP32-Robot-WebRTC",
+        "mushBrainDave/esp32-p4-imx-camera",
+        "payalneg/esp32p4-android-auto",
+        "panyihang/ESP32P4_6-2-inch_USB-Display",
+        "panyihang/USB-DRM-udisp-driver",
+        "MakersFunDuck/usb_extend_screen_CrowPanel_Advanced_10.1inch",
+        "Hiroki-Kawakami/Tab5-Screen-Streamer",
+        "Hiroki-Kawakami/Tab5-Media-Player",
+        "DatanoiseTV/usbip-esp32p4"
+      ],
+      "notes": {
+        "payalneg/esp32p4-android-auto": "Android Auto head unit on the ESP32-P4.",
+        "panyihang/ESP32P4_6-2-inch_USB-Display": "6.2-inch USB secondary display built on the ESP32-P4."
+      }
+    },
+    {
+      "id": "ai",
+      "en": "On-device AI and voice assistants",
+      "zh": "端侧 AI 与语音助手",
+      "repos": [
+        "78/xiaozhi-esp32",
+        "BoumedineBillal/esp32-pie-asr",
+        "BoumedineBillal/yolo26n_esp",
+        "BoumedineBillal/esp32-p4-vehicle-classifier",
+        "tlack/babytalk",
+        "waveshareteam/ESP32-AIChats",
+        "tangeai/xiaotai",
+        "AndyYuen/tab5-llm-client",
+        "eriktaveras/pana-companion",
+        "espressif/esp-dl"
+      ]
+    },
+    {
+      "id": "audio",
+      "en": "Audio and music",
+      "zh": "音频与音乐",
+      "repos": [
+        "schreibfaul1/ESP32-MiniWebRadio",
+        "sauloverissimo/ESP32_Host_MIDI",
+        "dvucinozd/Pajoniiir",
+        "copych/ESP32_SD_Sampler",
+        "copych/ESP32_SF2_Sampler_Synthesizer",
+        "zircothc/M5STACK-TAB5-SAMPLER-DRUM-MACHINE-2026",
+        "ernimen7/esp32-p4-c6-le-audio",
+        "Fangbrbr/M5MusicTab5",
+        "dmatking/esp32-p4-webradio"
+      ]
+    },
+    {
+      "id": "radio",
+      "en": "Radio, SDR, navigation and instruments",
+      "zh": "无线电、SDR、导航与仪器",
+      "repos": [
+        "jgauchia/IceNav-v3",
+        "SAMS0N1TE/LakeShark",
+        "Stevee87/Tactical-Radar-System-ESP32-P4-elcrow-Display",
+        "hardcoreerik/OrcSDR",
+        "hardcoreerik/esp-rtl-sdr",
+        "thefatmoop/rf-scope-p4-c5",
+        "hardparking/tab5-sdr",
+        "hardparking/Tab5-Meshtastic",
+        "skizzophrenic/Tab5-Monster-C5-CSI-Human-Sensing",
+        "ok-home/logic_analyzer",
+        "roblatour/ESP32TimeServer",
+        "chvvkumar/ESP32-P4-NINA-Display",
+        "johannesboernsen/ScopeBuddy"
+      ]
+    },
+    {
+      "id": "ui",
+      "en": "Displays, UI libraries and dashboards",
+      "zh": "显示、UI 库与信息屏",
+      "repos": [
+        "mrcodetastic/ESP32-HUB75-MatrixPanel-DMA",
+        "esp-arduino-libs/ESP32_Display_Panel",
+        "garagetinkering/Video_Game_Mini_Maps",
+        "fabkury/p3a",
+        "traviscea/center-cluster-esp32-p4",
+        "0015/StickiNote",
+        "0015/Grid_Board",
+        "embenix/ESP32-P4-DSI-Support-Hub",
+        "tobozo/LGFX_PPA",
+        "caesar-empereur/esp32p4-2inch-amoled-lvgl",
+        "RTechAI/ESP32-P4-LVGL-Boilerplate-3",
+        "mcherry/Tab5UI"
+      ],
+      "notes": {
+        "caesar-empereur/esp32p4-2inch-amoled-lvgl": "LVGL on a 2-inch AMOLED panel driven by the ESP32-P4."
+      }
+    },
+    {
+      "id": "tools",
+      "en": "Developer tools, languages and other hardware projects",
+      "zh": "开发工具、编程语言与其他硬件项目",
+      "repos": [
+        "esp-cpp/espp",
+        "odudex/Kern",
+        "php-baremetal/php-esp32-sdk",
+        "BoumedineBillal/esp32-p4-jit",
+        "Jason2866/esp32tool",
+        "pdlsurya/esp32-riscv-bare-metal-sdk",
+        "mcuw/ESP32-template",
+        "georgik/esp32-sdl3-swift-example",
+        "anticitizn/p4eregrine",
+        "tobozo/esp32-qemu-sim",
+        "Hiroki-Kawakami/Tab5-ADB",
+        "pocket-nexus/m5stack-firmware"
+      ]
+    },
+    {
+      "id": "boards",
+      "en": "Board support and vendor repositories",
+      "zh": "板级支持与厂商仓库",
+      "repos": [
+        "waveshareteam/ESP32-P4-Platform",
+        "waveshareteam/ESP32-P4-WIFI6-Touch-LCD-7B",
+        "Xinyuan-LilyGO/T-Display-P4",
+        "OLIMEX/ESP32-P4-DevKit",
+        "OLIMEX/ESP32-P4-PC",
+        "SmartArduino/ESPP4-A",
+        "m5stack/M5Tab5-UserDemo",
+        "p1ngb4ck/unofficial_guition_esp32p4_repo",
+        "DRubioG/JC-ESP32P4-M3-DEV",
+        "cheops/JC1060P470C_I_W",
+        "wegi1/ESP32P4-JC1060P470C-I_W_Y",
+        "ultramcu/guition-jc4880p4-bsp"
+      ],
+      "notes": {
+        "p1ngb4ck/unofficial_guition_esp32p4_repo": "Community-collected documentation and examples for Guition ESP32-P4 boards."
+      }
+    },
+    {
+      "id": "frameworks",
+      "en": "Frameworks and official components",
+      "zh": "开发框架与官方组件",
+      "blurb_en": "What you build on. Listed in a fixed order, not by stars.",
+      "blurb_zh": "开发基础。按固定顺序排列,不按 star 数。",
+      "sort": false,
+      "repos": [
+        "espressif/esp-idf",
+        "espressif/arduino-esp32",
+        "micropython/micropython",
+        "esphome/esphome",
+        "apache/nuttx",
+        "lvgl/lvgl",
+        "espressif/esp-hosted-mcu",
+        "espressif/esp-video-components",
+        "espressif/esp-bsp",
+        "espressif/esp-dev-kits",
+        "espressif/esp-iot-solution",
+        "espressif/esp-webrtc-solution"
+      ],
+      "notes": {
+        "espressif/esp-idf": "Espressif's official framework. ESP32-P4 is supported from v5.3.",
+        "espressif/arduino-esp32": "Arduino core for ESP32 chips. ESP32-P4 is supported from v3.1.",
+        "micropython/micropython": "MicroPython. The ESP32 port includes ESP32-P4 boards.",
+        "esphome/esphome": "ESPHome, with ESP32-P4 support through its ESP-IDF backend.",
+        "apache/nuttx": "Apache NuttX RTOS, which has an ESP32-P4 port.",
+        "lvgl/lvgl": "The graphics library most P4 display projects in this list use.",
+        "espressif/esp-hosted-mcu": "Gives the radio-less P4 Wi-Fi and Bluetooth through a companion ESP32-C6 or C5.",
+        "espressif/esp-video-components": "Camera (MIPI-CSI, DVP), ISP and video pipeline components.",
+        "espressif/esp-webrtc-solution": "WebRTC stack and examples, including camera and two-way audio on the ESP32-P4."
+      }
+    }
+  ]
+}
